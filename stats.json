@@ -1,24 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-14T19:04:51+00:00",
-"rel": 4,
-"topic": "Steuern / Steueranreize für Film- und TV-Produktion",
-"sent": false
-},
-{
-"at": "2026-11-14T19:04:57+00:00",
-"rel": 4,
-"topic": "Gesetzgebung / Haushalt (Rüstung, Luftverkehr, Genehmigungen, Aktienhandel-Verbot)",
-"sent": false
-},
-{
-"at": "2026-11-14T19:04:59+00:00",
-"rel": 1,
-"topic": "Wahlkampf / Persönliches",
-"sent": false
-},
-{
 "at": "2026-11-14T21:05:14+00:00",
 "rel": 1,
 "topic": "Unklar (nur Bilder, kein Text)",
@@ -1156,6 +1138,18 @@
 "at": "2026-11-28T16:13:21+00:00",
 "rel": 1,
 "topic": "Kein Inhalt (nur Video-Link)",
+"sent": false
+},
+{
+"at": "2026-11-28T19:12:57+00:00",
+"rel": 1,
+"topic": "Medien / Kritik an Berichterstattung",
+"sent": false
+},
+{
+"at": "2026-11-28T19:13:03+00:00",
+"rel": 2,
+"topic": "KI / Sprachstil, SEC",
 "sent": false
 }
 ],
