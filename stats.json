@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-15T21:04:51+00:00",
-"rel": 3,
-"topic": "Geopolitik / Iran-Krieg",
-"sent": false
-},
-{
 "at": "2026-11-16T03:05:10+00:00",
 "rel": 2,
 "topic": "Krieg / Politik (Meinungsbeitrag)",
@@ -1042,6 +1036,12 @@
 "at": "2026-11-29T17:46:14+00:00",
 "rel": 1,
 "topic": "Persönlich / Kondolenz",
+"sent": false
+},
+{
+"at": "2026-11-29T21:20:15+00:00",
+"rel": 4,
+"topic": "Sanktionen / Iran / Energie (Ölmarkt)",
 "sent": false
 }
 ],
