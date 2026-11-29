@@ -1,120 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-14T21:05:14+00:00",
-"rel": 1,
-"topic": "Unklar (nur Bilder, kein Text)",
-"sent": false
-},
-{
-"at": "2026-11-14T21:05:16+00:00",
-"rel": 1,
-"topic": "Sonstiges (Repost ohne Text)",
-"sent": false
-},
-{
-"at": "2026-11-14T21:05:19+00:00",
-"rel": 1,
-"topic": "Repost ohne eigenen Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-14T21:05:22+00:00",
-"rel": 1,
-"topic": "Sonstiges (Reposts ohne Text)",
-"sent": false
-},
-{
-"at": "2026-11-14T21:05:24+00:00",
-"rel": 1,
-"topic": "Kein Thema erkennbar (reiner Repost)",
-"sent": false
-},
-{
-"at": "2026-11-14T21:05:27+00:00",
-"rel": 1,
-"topic": "Reposts ohne eigenen Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-14T21:05:33+00:00",
-"rel": 2,
-"topic": "Infrastruktur / Golfplatz Washington D.C. (Innenministerium)",
-"sent": false
-},
-{
-"at": "2026-11-14T23:04:58+00:00",
-"rel": 1,
-"topic": "Persönlicher Angriff / Justiz (Kalifornien)",
-"sent": false
-},
-{
-"at": "2026-11-15T01:05:14+00:00",
-"rel": 4,
-"topic": "Börse / Marktstimmung",
-"sent": false
-},
-{
-"at": "2026-11-15T03:05:28+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-11-15T03:05:31+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-11-15T03:05:34+00:00",
-"rel": 2,
-"topic": "Repost ohne eigenen Text",
-"sent": false
-},
-{
-"at": "2026-11-15T03:05:38+00:00",
-"rel": 1,
-"topic": "Unbekannt (nur Bild-Platzhalter)",
-"sent": false
-},
-{
-"at": "2026-11-15T15:05:38+00:00",
-"rel": 4,
-"topic": "Infrastruktur / Flugsicherung (FAA) / Staatsausgaben",
-"sent": false
-},
-{
-"at": "2026-11-15T15:05:44+00:00",
-"rel": 4,
-"topic": "Staatliche Aufträge / Infrastruktur (Flugsicherung)",
-"sent": false
-},
-{
-"at": "2026-11-15T15:05:47+00:00",
-"rel": 1,
-"topic": "Allgemein / Eigenlob",
-"sent": false
-},
-{
-"at": "2026-11-15T15:05:51+00:00",
-"rel": 2,
-"topic": "Golfplatz / Justiz / Innenministerium",
-"sent": false
-},
-{
-"at": "2026-11-15T17:05:19+00:00",
-"rel": 1,
-"topic": "Kein Textinhalt (nur Bildverweis)",
-"sent": false
-},
-{
-"at": "2026-11-15T17:05:22+00:00",
-"rel": 1,
-"topic": "Kein Inhalt",
-"sent": false
-},
-{
 "at": "2026-11-15T21:04:51+00:00",
 "rel": 3,
 "topic": "Geopolitik / Iran-Krieg",
@@ -1150,6 +1036,12 @@
 "at": "2026-11-28T19:13:03+00:00",
 "rel": 2,
 "topic": "KI / Sprachstil, SEC",
+"sent": false
+},
+{
+"at": "2026-11-29T17:46:14+00:00",
+"rel": 1,
+"topic": "Persönlich / Kondolenz",
 "sent": false
 }
 ],
