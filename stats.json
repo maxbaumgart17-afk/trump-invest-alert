@@ -1,18 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-16T13:04:59+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-11-16T13:05:02+00:00",
-"rel": 2,
-"topic": "Repost ohne erkennbaren Inhalt",
-"sent": false
-},
-{
 "at": "2026-11-16T17:10:43+00:00",
 "rel": 3,
 "topic": "Geopolitik / Iran-Konflikt / Rüstung",
@@ -1054,6 +1042,12 @@
 "at": "2026-11-30T03:20:32+00:00",
 "rel": 2,
 "topic": "Politik (Spanien-Wahl)",
+"sent": false
+},
+{
+"at": "2026-11-30T15:53:16+00:00",
+"rel": 4,
+"topic": "Geopolitik, Sanktionen, Öl/Energie",
 "sent": false
 }
 ],
