@@ -1073,6 +1073,18 @@
 "rel": 2,
 "topic": "Sonstiges (Weiterleitung ohne eigenen Inhalt)",
 "sent": false
+},
+{
+"at": "2026-11-30T00:33:58+00:00",
+"rel": 1,
+"topic": "Sonstiges (kein erkennbarer Wirtschaftsbezug)",
+"sent": false
+},
+{
+"at": "2026-11-30T00:34:01+00:00",
+"rel": 2,
+"topic": "Unklar (Repost ohne eigenen Text)",
+"sent": false
 }
 ],
 "last_summary": "2026-11-29"
