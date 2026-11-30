@@ -1061,6 +1061,18 @@
 "rel": 1,
 "topic": "Sonstiges (Retweet ohne Inhalt)",
 "sent": false
+},
+{
+"at": "2026-11-30T00:06:47+00:00",
+"rel": 1,
+"topic": "Sonstiges",
+"sent": false
+},
+{
+"at": "2026-11-30T00:06:50+00:00",
+"rel": 2,
+"topic": "Sonstiges (Weiterleitung ohne eigenen Inhalt)",
+"sent": false
 }
 ],
 "last_summary": "2026-11-29"
