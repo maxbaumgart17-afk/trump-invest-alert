@@ -1,18 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-17T22:11:49+00:00",
-"rel": 4,
-"topic": "Energie/Ölpreis",
-"sent": false
-},
-{
-"at": "2026-11-18T01:18:05+00:00",
-"rel": 1,
-"topic": "Persönlich / Dank",
-"sent": false
-},
-{
 "at": "2026-11-18T08:39:26+00:00",
 "rel": 6,
 "topic": "Handelsabkommen / Landwirtschaft / Energie",
@@ -994,6 +982,36 @@
 "at": "2026-12-01T06:35:20+00:00",
 "rel": 1,
 "topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-02T03:33:23+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt (nur Video-Hinweis)",
+"sent": false
+},
+{
+"at": "2026-12-02T03:33:26+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Video-Verweis)",
+"sent": false
+},
+{
+"at": "2026-12-02T03:33:28+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Video-Verweis)",
+"sent": false
+},
+{
+"at": "2026-12-02T03:33:33+00:00",
+"rel": 4,
+"topic": "Geopolitik / Öl (Irak)",
+"sent": false
+},
+{
+"at": "2026-12-02T03:33:39+00:00",
+"rel": 6,
+"topic": "Regulierung / Genehmigungsverfahren (Permitting Reform)",
 "sent": false
 }
 ],
