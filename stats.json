@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-18T08:39:26+00:00",
-"rel": 6,
-"topic": "Handelsabkommen / Landwirtschaft / Energie",
-"sent": false
-},
-{
 "at": "2026-11-19T13:53:20+00:00",
 "rel": 1,
 "topic": "Sonstiges (kein Inhalt)",
@@ -1018,6 +1012,30 @@
 "at": "2026-12-02T04:52:50+00:00",
 "rel": 6,
 "topic": "Zölle und Handelspolitik",
+"sent": false
+},
+{
+"at": "2026-12-03T03:06:37+00:00",
+"rel": 2,
+"topic": "Politik / Lokale Verwaltung (Flughafen-Namensstreit)",
+"sent": false
+},
+{
+"at": "2026-12-03T03:06:46+00:00",
+"rel": 6,
+"topic": "Rüstung / Militärhaushalt",
+"sent": true
+},
+{
+"at": "2026-12-03T03:06:48+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Video-Link)",
+"sent": false
+},
+{
+"at": "2026-12-03T03:06:51+00:00",
+"rel": 2,
+"topic": "Begnadigung / Kultur",
 "sent": false
 }
 ],
