@@ -995,6 +995,12 @@
 "rel": 7,
 "topic": "Halbleiter / Industriepolitik / Investitionen",
 "sent": true
+},
+{
+"at": "2026-12-04T18:30:11+00:00",
+"rel": 2,
+"topic": "Kultur / Infrastruktur (Kennedy Center)",
+"sent": false
 }
 ],
 "last_summary": "2026-11-29"
