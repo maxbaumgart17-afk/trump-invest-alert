@@ -1007,6 +1007,18 @@
 "rel": 1,
 "topic": "Persönlich / Justiz (John Bolton)",
 "sent": false
+},
+{
+"at": "2026-12-04T19:40:29+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-04T19:40:34+00:00",
+"rel": 5,
+"topic": "Infrastruktur / Bauwirtschaft",
+"sent": false
 }
 ],
 "last_summary": "2026-11-29"
