@@ -1,174 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-19T13:53:20+00:00",
-"rel": 1,
-"topic": "Sonstiges (kein Inhalt)",
-"sent": false
-},
-{
-"at": "2026-11-19T13:53:22+00:00",
-"rel": 2,
-"topic": "Unklar (Repost ohne eigenen Text)",
-"sent": false
-},
-{
-"at": "2026-11-19T13:53:25+00:00",
-"rel": 1,
-"topic": "Sonstiges",
-"sent": false
-},
-{
-"at": "2026-11-19T13:53:27+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-19T13:53:30+00:00",
-"rel": 2,
-"topic": "Innenpolitik / Kongresswahlen",
-"sent": false
-},
-{
-"at": "2026-11-19T13:53:33+00:00",
-"rel": 1,
-"topic": "Unklar / kein Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-19T13:53:35+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
-"at": "2026-11-19T13:53:37+00:00",
-"rel": 1,
-"topic": "Kriminalität / Einwanderung (lokaler Verkehrsunfall)",
-"sent": false
-},
-{
-"at": "2026-11-19T13:53:42+00:00",
-"rel": 4,
-"topic": "Agrarpolitik / Farm Bill",
-"sent": false
-},
-{
-"at": "2026-11-19T13:53:44+00:00",
-"rel": 1,
-"topic": "Persönlich / Sport / Glückwunsch",
-"sent": false
-},
-{
-"at": "2026-11-19T16:59:34+00:00",
-"rel": 1,
-"topic": "Sonstiges (kein Inhalt)",
-"sent": false
-},
-{
-"at": "2026-11-19T16:59:37+00:00",
-"rel": 2,
-"topic": "Sonstiges (Repost)",
-"sent": false
-},
-{
-"at": "2026-11-19T17:03:44+00:00",
-"rel": 5,
-"topic": "Handelsabkommen (Thailand, Philippinen)",
-"sent": false
-},
-{
-"at": "2026-11-19T19:23:38+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
-"at": "2026-11-19T19:36:45+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Video-Verweis)",
-"sent": false
-},
-{
-"at": "2026-11-19T22:01:49+00:00",
-"rel": 1,
-"topic": "Sport / Begnadigung",
-"sent": false
-},
-{
-"at": "2026-11-19T22:17:55+00:00",
-"rel": 1,
-"topic": "Sonstiges (kein Inhalt)",
-"sent": false
-},
-{
-"at": "2026-11-19T22:19:01+00:00",
-"rel": 2,
-"topic": "Sonstiges (Repost ohne eigenen Text)",
-"sent": false
-},
-{
-"at": "2026-11-19T22:20:05+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Video-Verweis)",
-"sent": false
-},
-{
-"at": "2026-11-19T22:20:08+00:00",
-"rel": 1,
-"topic": "Sonstiges (Repost ohne erkennbaren Inhalt)",
-"sent": false
-},
-{
-"at": "2026-11-19T22:28:15+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
-"at": "2026-11-19T22:49:23+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-11-20T00:31:43+00:00",
-"rel": 2,
-"topic": "Medien / Politik",
-"sent": false
-},
-{
-"at": "2026-11-20T00:33:48+00:00",
-"rel": 1,
-"topic": "Kultur",
-"sent": false
-},
-{
-"at": "2026-11-20T00:38:54+00:00",
-"rel": 4,
-"topic": "Konjunktur / Industrie (Reindustrialisierung)",
-"sent": false
-},
-{
-"at": "2026-11-20T00:48:59+00:00",
-"rel": 1,
-"topic": "Sonstiges (kein Inhalt)",
-"sent": false
-},
-{
-"at": "2026-11-20T00:50:04+00:00",
-"rel": 1,
-"topic": "Politik / Personal (Regierung)",
-"sent": false
-},
-{
-"at": "2026-11-20T01:52:19+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
 "at": "2026-11-20T13:05:26+00:00",
 "rel": 5,
 "topic": "Geopolitik / Diplomatie (China, Russland)",
@@ -1036,6 +868,84 @@
 "at": "2026-12-03T03:06:51+00:00",
 "rel": 2,
 "topic": "Begnadigung / Kultur",
+"sent": false
+},
+{
+"at": "2026-12-04T04:33:57+00:00",
+"rel": 1,
+"topic": "Persönlich / Nobelpreis (kein Wirtschaftsbezug)",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:02+00:00",
+"rel": 5,
+"topic": "Geopolitik / Verteidigung / Iran-Konflikt",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:08+00:00",
+"rel": 6,
+"topic": "Unternehmen / Regulierung / KI-Chips",
+"sent": true
+},
+{
+"at": "2026-12-04T04:34:13+00:00",
+"rel": 2,
+"topic": "Persönlicher Angriff / Wahlkampf",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:18+00:00",
+"rel": 5,
+"topic": "Rüstung / Verteidigungsausgaben",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:22+00:00",
+"rel": 2,
+"topic": "Bauprojekt / Spenden (White House Ballroom)",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:24+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Video-Verweis)",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:27+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Video-Verweis)",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:29+00:00",
+"rel": 1,
+"topic": "Retweet ohne Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:32+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:34+00:00",
+"rel": 2,
+"topic": "Sonstiges (Repost ohne erkennbaren Inhalt)",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:37+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Video-Link)",
+"sent": false
+},
+{
+"at": "2026-12-04T04:34:39+00:00",
+"rel": 1,
+"topic": "Sonstiges (Repost ohne Inhalt)",
 "sent": false
 }
 ],
