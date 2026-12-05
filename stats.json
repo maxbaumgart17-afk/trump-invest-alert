@@ -863,6 +863,12 @@
 "rel": 1,
 "topic": "Kein erkennbares Thema",
 "sent": false
+},
+{
+"at": "2026-12-05T21:30:10+00:00",
+"rel": 1,
+"topic": "Keine Aussage erkennbar",
+"sent": false
 }
 ],
 "last_summary": "2026-11-29"
