@@ -1037,6 +1037,12 @@
 "rel": 1,
 "topic": "Personalie (Regierung/Pressestelle)",
 "sent": false
+},
+{
+"at": "2026-12-05T16:29:01+00:00",
+"rel": 1,
+"topic": "Sonstiges (kein Textinhalt)",
+"sent": false
 }
 ],
 "last_summary": "2026-11-29"
