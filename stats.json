@@ -1,54 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-21T21:10:28+00:00",
-"rel": 1,
-"topic": "Sonstiges / kein Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-21T21:10:32+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
-"at": "2026-11-21T21:10:35+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-21T21:10:39+00:00",
-"rel": 1,
-"topic": "Kein Inhalt erkennbar",
-"sent": false
-},
-{
-"at": "2026-11-21T21:11:43+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
-"at": "2026-11-21T21:21:50+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-21T21:21:53+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-21T21:21:56+00:00",
-"rel": 1,
-"topic": "Unbekannt (nur Bild)",
-"sent": false
-},
-{
 "at": "2026-11-21T21:22:00+00:00",
 "rel": 1,
 "topic": "Kein erkennbares Thema",
@@ -898,6 +850,12 @@
 "at": "2026-12-05T21:08:50+00:00",
 "rel": 1,
 "topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-05T21:21:56+00:00",
+"rel": 1,
+"topic": "Kein auswertbarer Inhalt",
 "sent": false
 }
 ],
