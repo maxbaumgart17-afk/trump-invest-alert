@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-21T21:22:00+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
 "at": "2026-11-22T13:11:38+00:00",
 "rel": 2,
 "topic": "Migration / Grenzpolitik",
@@ -856,6 +850,12 @@
 "at": "2026-12-05T21:21:56+00:00",
 "rel": 1,
 "topic": "Kein auswertbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-05T21:23:00+00:00",
+"rel": 1,
+"topic": "Unklar (nur Bild-Hinweis)",
 "sent": false
 }
 ],
