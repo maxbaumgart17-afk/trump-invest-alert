@@ -1,72 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-21T20:55:43+00:00",
-"rel": 1,
-"topic": "Sonstiges",
-"sent": false
-},
-{
-"at": "2026-11-21T20:58:48+00:00",
-"rel": 1,
-"topic": "Sonstiges (kein Textinhalt)",
-"sent": false
-},
-{
-"at": "2026-11-21T20:58:52+00:00",
-"rel": 1,
-"topic": "Unbekannt (kein Textinhalt)",
-"sent": false
-},
-{
-"at": "2026-11-21T20:58:55+00:00",
-"rel": 1,
-"topic": "Nicht bewertbar (nur Bild-Hinweis)",
-"sent": false
-},
-{
-"at": "2026-11-21T20:58:59+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
-"at": "2026-11-21T20:59:01+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-21T20:59:05+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-21T21:00:10+00:00",
-"rel": 1,
-"topic": "Unklar (nur Bild-Hinweis)",
-"sent": false
-},
-{
-"at": "2026-11-21T21:01:14+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Bild)",
-"sent": false
-},
-{
-"at": "2026-11-21T21:01:18+00:00",
-"rel": 1,
-"topic": "Unklar (nur Bild, kein Text)",
-"sent": false
-},
-{
-"at": "2026-11-21T21:04:23+00:00",
-"rel": 1,
-"topic": "Unklar (kein Textinhalt)",
-"sent": false
-},
-{
 "at": "2026-11-21T21:10:28+00:00",
 "rel": 1,
 "topic": "Sonstiges / kein Inhalt",
@@ -934,6 +868,12 @@
 "at": "2026-12-05T20:55:30+00:00",
 "rel": 1,
 "topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-05T21:05:35+00:00",
+"rel": 1,
+"topic": "Nicht bewertbar (nur Bildhinweis)",
 "sent": false
 }
 ],
