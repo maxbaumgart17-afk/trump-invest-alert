@@ -1,24 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-22T21:48:53+00:00",
-"rel": 6,
-"topic": "Energie/Ölpreis, Geopolitik (Iran), Aktienmarkt",
-"sent": false
-},
-{
-"at": "2026-11-22T21:50:59+00:00",
-"rel": 5,
-"topic": "Energie / Ölpreis",
-"sent": false
-},
-{
-"at": "2026-11-22T21:56:03+00:00",
-"rel": 1,
-"topic": "Politik / Migration / Sozialleistungen",
-"sent": false
-},
-{
 "at": "2026-11-23T02:57:01+00:00",
 "rel": 4,
 "topic": "Unternehmen (Nvidia, Führungsfrage)",
@@ -910,6 +892,18 @@
 "at": "2026-12-06T21:29:03+00:00",
 "rel": 3,
 "topic": "Geopolitik / Iran-Wirtschaftskrise",
+"sent": false
+},
+{
+"at": "2026-12-06T23:40:20+00:00",
+"rel": 1,
+"topic": "Kein Thema erkennbar (nur Videohinweis)",
+"sent": false
+},
+{
+"at": "2026-12-06T23:40:23+00:00",
+"rel": 2,
+"topic": "Repost ohne eigenen Inhalt",
 "sent": false
 }
 ],
