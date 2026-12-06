@@ -1,18 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-22T20:57:38+00:00",
-"rel": 1,
-"topic": "Unklar (nur Bild)",
-"sent": false
-},
-{
-"at": "2026-11-22T21:11:44+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Video-Verweis)",
-"sent": false
-},
-{
 "at": "2026-11-22T21:48:53+00:00",
 "rel": 6,
 "topic": "Energie/Ölpreis, Geopolitik (Iran), Aktienmarkt",
@@ -916,6 +904,12 @@
 "at": "2026-12-06T20:01:51+00:00",
 "rel": 2,
 "topic": "Persönlich / Retweet (Lob für Floyd)",
+"sent": false
+},
+{
+"at": "2026-12-06T21:29:03+00:00",
+"rel": 3,
+"topic": "Geopolitik / Iran-Wirtschaftskrise",
 "sent": false
 }
 ],
