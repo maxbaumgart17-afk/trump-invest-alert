@@ -1,18 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-22T13:11:38+00:00",
-"rel": 2,
-"topic": "Migration / Grenzpolitik",
-"sent": false
-},
-{
-"at": "2026-11-22T13:47:51+00:00",
-"rel": 2,
-"topic": "Politik / Senat (persönlicher Angriff)",
-"sent": false
-},
-{
 "at": "2026-11-22T15:03:06+00:00",
 "rel": 1,
 "topic": "Kein erkennbares Thema (nur Video-Hinweis)",
@@ -904,6 +892,12 @@
 "at": "2026-12-06T12:50:38+00:00",
 "rel": 1,
 "topic": "Sonstiges (Repost ohne eigenen Text)",
+"sent": false
+},
+{
+"at": "2026-12-06T14:04:48+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema",
 "sent": false
 }
 ],
