@@ -1,42 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-22T15:22:33+00:00",
-"rel": 1,
-"topic": "Sonstiges / kein Textinhalt",
-"sent": false
-},
-{
-"at": "2026-11-22T15:22:36+00:00",
-"rel": 1,
-"topic": "Repost ohne eigenen Text",
-"sent": false
-},
-{
-"at": "2026-11-22T17:55:05+00:00",
-"rel": 4,
-"topic": "Börse / Marktstimmung (US-Aktien, NASDAQ)",
-"sent": false
-},
-{
-"at": "2026-11-22T17:55:08+00:00",
-"rel": 1,
-"topic": "Kein Textinhalt",
-"sent": false
-},
-{
-"at": "2026-11-22T17:55:10+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-11-22T18:15:20+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
 "at": "2026-11-22T20:57:38+00:00",
 "rel": 1,
 "topic": "Unklar (nur Bild)",
@@ -875,7 +839,61 @@
 "rel": 7,
 "topic": "Fed/Zinsen",
 "sent": true
+},
+{
+"at": "2026-12-06T18:52:08+00:00",
+"rel": 1,
+"topic": "Sonstiges (kein Text, nur Video)",
+"sent": false
+},
+{
+"at": "2026-12-06T18:52:11+00:00",
+"rel": 1,
+"topic": "Sonstiges / persönlich",
+"sent": false
+},
+{
+"at": "2026-12-06T18:52:13+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema",
+"sent": false
+},
+{
+"at": "2026-12-06T18:52:16+00:00",
+"rel": 1,
+"topic": "Sonstiges (Repost ohne eigenen Inhalt)",
+"sent": false
+},
+{
+"at": "2026-12-06T18:52:19+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Videohinweis)",
+"sent": false
+},
+{
+"at": "2026-12-06T18:52:22+00:00",
+"rel": 2,
+"topic": "Unklar (Retweet ohne Text)",
+"sent": false
+},
+{
+"at": "2026-12-06T18:52:24+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Video-Link)",
+"sent": false
+},
+{
+"at": "2026-12-06T18:52:27+00:00",
+"rel": 2,
+"topic": "Repost ohne eigenen Text",
+"sent": false
+},
+{
+"at": "2026-12-06T18:52:30+00:00",
+"rel": 1,
+"topic": "Gedenken / Sicherheitspolitik",
+"sent": false
 }
 ],
-"last_summary": "2026-11-29"
+"last_summary": "2026-12-06"
 }
