@@ -905,6 +905,18 @@
 "rel": 1,
 "topic": "Sonstiges (Repost ohne erkennbaren Inhalt)",
 "sent": false
+},
+{
+"at": "2026-12-06T14:06:57+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Video-Hinweis)",
+"sent": false
+},
+{
+"at": "2026-12-06T14:07:05+00:00",
+"rel": 1,
+"topic": "Sonstiges (Repost ohne erkennbaren Inhalt)",
+"sent": false
 }
 ],
 "last_summary": "2026-11-29"
