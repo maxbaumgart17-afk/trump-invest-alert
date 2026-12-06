@@ -905,6 +905,18 @@
 "rel": 1,
 "topic": "Repost ohne eigenen Inhalt",
 "sent": false
+},
+{
+"at": "2026-12-06T20:01:48+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Video-Verweis)",
+"sent": false
+},
+{
+"at": "2026-12-06T20:01:51+00:00",
+"rel": 2,
+"topic": "Persönlich / Retweet (Lob für Floyd)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
