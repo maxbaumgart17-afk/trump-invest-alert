@@ -893,6 +893,18 @@
 "rel": 1,
 "topic": "Gedenken / Sicherheitspolitik",
 "sent": false
+},
+{
+"at": "2026-12-06T20:00:41+00:00",
+"rel": 1,
+"topic": "Kein Thema erkennbar (nur Videoverweis)",
+"sent": false
+},
+{
+"at": "2026-12-06T20:00:44+00:00",
+"rel": 1,
+"topic": "Repost ohne eigenen Inhalt",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
