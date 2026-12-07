@@ -923,6 +923,12 @@
 "rel": 2,
 "topic": "Kriminalität / Stadtpolitik (New York, Chicago, LA)",
 "sent": false
+},
+{
+"at": "2026-12-07T00:06:40+00:00",
+"rel": 1,
+"topic": "Persönlicher Angriff / Wahlkampf",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
