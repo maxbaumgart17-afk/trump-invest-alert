@@ -983,6 +983,24 @@
 "rel": 7,
 "topic": "Fed/Zinsen",
 "sent": false
+},
+{
+"at": "2026-12-07T04:31:19+00:00",
+"rel": 1,
+"topic": "Sonstiges (Repost ohne Inhalt)",
+"sent": false
+},
+{
+"at": "2026-12-07T04:31:21+00:00",
+"rel": 1,
+"topic": "Politik / Russland-Ermittlungen",
+"sent": false
+},
+{
+"at": "2026-12-07T04:31:24+00:00",
+"rel": 1,
+"topic": "Personalie (Regierung/Presse)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
