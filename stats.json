@@ -1043,6 +1043,18 @@
 "rel": 2,
 "topic": "Justiz / Senat (Richterernennungen)",
 "sent": false
+},
+{
+"at": "2026-12-08T12:05:12+00:00",
+"rel": 1,
+"topic": "Politik / Innenpolitik (Russland-Ermittlungen)",
+"sent": false
+},
+{
+"at": "2026-12-08T12:05:14+00:00",
+"rel": 2,
+"topic": "Innenpolitik / Russland-Untersuchung",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
