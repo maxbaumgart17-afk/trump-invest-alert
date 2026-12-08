@@ -1031,6 +1031,12 @@
 "rel": 1,
 "topic": "Persönlich / Retweet (kein wirtschaftlicher Bezug)",
 "sent": false
+},
+{
+"at": "2026-12-08T11:37:59+00:00",
+"rel": 1,
+"topic": "Sonstiges (Repost ohne Inhalt)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
