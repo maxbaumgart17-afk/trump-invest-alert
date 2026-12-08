@@ -1,24 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-24T17:16:57+00:00",
-"rel": 2,
-"topic": "Sport / Veranstaltungen",
-"sent": false
-},
-{
-"at": "2026-11-24T17:38:05+00:00",
-"rel": 2,
-"topic": "Diplomatie / Geschenk / Stadtbild Washington",
-"sent": false
-},
-{
-"at": "2026-11-24T17:42:11+00:00",
-"rel": 1,
-"topic": "Personalie Justiz (Richternominierung)",
-"sent": false
-},
-{
 "at": "2026-11-24T22:36:14+00:00",
 "rel": 2,
 "topic": "Golfplatz / Bundesbehörden (Interior Department) / Justiz",
@@ -1060,6 +1042,24 @@
 "at": "2026-12-08T12:06:19+00:00",
 "rel": 2,
 "topic": "Weißes Haus / Bauprojekt (Ballsaal)",
+"sent": false
+},
+{
+"at": "2026-12-08T22:04:15+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-08T22:04:18+00:00",
+"rel": 1,
+"topic": "Nicht bewertbar (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-08T22:04:20+00:00",
+"rel": 2,
+"topic": "Politik/Justiz (Gedenken, Terrorismus-Einstufung)",
 "sent": false
 }
 ],
