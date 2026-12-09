@@ -1061,6 +1061,12 @@
 "rel": 7,
 "topic": "Fed/Zinsen",
 "sent": true
+},
+{
+"at": "2026-12-09T00:48:54+00:00",
+"rel": 1,
+"topic": "Wahlkampf / Personalie",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
