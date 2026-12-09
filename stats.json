@@ -1067,6 +1067,12 @@
 "rel": 1,
 "topic": "Wahlkampf / Personalie",
 "sent": false
+},
+{
+"at": "2026-12-09T00:49:58+00:00",
+"rel": 2,
+"topic": "Personalie Weißes Haus",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
