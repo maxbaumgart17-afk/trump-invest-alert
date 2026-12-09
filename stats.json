@@ -1,60 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-25T00:59:29+00:00",
-"rel": 1,
-"topic": "Politik / persönlicher Angriff",
-"sent": false
-},
-{
-"at": "2026-11-25T00:59:31+00:00",
-"rel": 1,
-"topic": "Justiz / Kalifornien (Begnadigungen)",
-"sent": false
-},
-{
-"at": "2026-11-25T00:59:33+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-11-25T01:05:38+00:00",
-"rel": 1,
-"topic": "Sonstiges (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-11-25T15:47:06+00:00",
-"rel": 2,
-"topic": "Katastrophenschutz / Militär (Iowa)",
-"sent": false
-},
-{
-"at": "2026-11-25T17:15:36+00:00",
-"rel": 2,
-"topic": "Börse / Wahlkommentar",
-"sent": false
-},
-{
-"at": "2026-11-25T20:05:09+00:00",
-"rel": 1,
-"topic": "Lob / Persönlich (Armee in Iowa)",
-"sent": false
-},
-{
-"at": "2026-11-25T20:29:16+00:00",
-"rel": 1,
-"topic": "Politik / persönlicher Angriff",
-"sent": false
-},
-{
-"at": "2026-11-25T20:39:23+00:00",
-"rel": 1,
-"topic": "Medien / Politik (CNN-Angriff)",
-"sent": false
-},
-{
 "at": "2026-11-26T05:13:59+00:00",
 "rel": 1,
 "topic": "Sonstiges (Persönliches/Politische Rhetorik)",
@@ -1072,6 +1018,30 @@
 "at": "2026-12-09T00:49:58+00:00",
 "rel": 2,
 "topic": "Personalie Weißes Haus",
+"sent": false
+},
+{
+"at": "2026-12-09T22:13:34+00:00",
+"rel": 2,
+"topic": "Wahlkampf / Endorsement",
+"sent": false
+},
+{
+"at": "2026-12-09T22:13:37+00:00",
+"rel": 2,
+"topic": "Wahlkampf / Politische Unterstützung",
+"sent": false
+},
+{
+"at": "2026-12-09T22:13:39+00:00",
+"rel": 1,
+"topic": "Wahlkampf / Parteiinterna",
+"sent": false
+},
+{
+"at": "2026-12-09T22:13:46+00:00",
+"rel": 6,
+"topic": "Fed/Zinsen",
 "sent": false
 }
 ],
