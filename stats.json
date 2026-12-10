@@ -1043,6 +1043,12 @@
 "rel": 6,
 "topic": "Fed/Zinsen",
 "sent": false
+},
+{
+"at": "2026-12-10T00:00:08+00:00",
+"rel": 5,
+"topic": "Geopolitik / Iran-Krieg",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
