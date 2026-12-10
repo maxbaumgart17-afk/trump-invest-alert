@@ -1,36 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-26T05:13:59+00:00",
-"rel": 1,
-"topic": "Sonstiges (Persönliches/Politische Rhetorik)",
-"sent": false
-},
-{
-"at": "2026-11-26T05:15:02+00:00",
-"rel": 1,
-"topic": "Persönlich / Lob (Repost)",
-"sent": false
-},
-{
-"at": "2026-11-26T05:19:06+00:00",
-"rel": 1,
-"topic": "Sonstiges / Repost",
-"sent": false
-},
-{
-"at": "2026-11-26T05:20:09+00:00",
-"rel": 2,
-"topic": "Ehrungen / Persönliches",
-"sent": false
-},
-{
-"at": "2026-11-26T05:48:17+00:00",
-"rel": 3,
-"topic": "Politik / Medienkritik (Wirtschaftsbezug nur am Rande)",
-"sent": false
-},
-{
 "at": "2026-11-26T12:42:08+00:00",
 "rel": 5,
 "topic": "Konjunktur (US-BIP)",
@@ -1048,6 +1018,30 @@
 "at": "2026-12-10T00:00:08+00:00",
 "rel": 5,
 "topic": "Geopolitik / Iran-Krieg",
+"sent": false
+},
+{
+"at": "2026-12-10T11:11:48+00:00",
+"rel": 1,
+"topic": "Kein Thema erkennbar",
+"sent": false
+},
+{
+"at": "2026-12-10T11:11:51+00:00",
+"rel": 2,
+"topic": "Repost ohne eigenen Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-10T11:11:54+00:00",
+"rel": 1,
+"topic": "Sonstiges (Video-Link ohne Inhalt)",
+"sent": false
+},
+{
+"at": "2026-12-10T11:11:57+00:00",
+"rel": 1,
+"topic": "Repost ohne eigenen Inhalt",
 "sent": false
 }
 ],
