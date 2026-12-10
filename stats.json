@@ -1061,6 +1061,18 @@
 "rel": 1,
 "topic": "Kein Thema erkennbar (Video-Link ohne Text)",
 "sent": false
+},
+{
+"at": "2026-12-10T11:14:12+00:00",
+"rel": 2,
+"topic": "Unklar (Repost ohne eigenen Text)",
+"sent": false
+},
+{
+"at": "2026-12-10T11:14:15+00:00",
+"rel": 6,
+"topic": "Geopolitik / Iran-Krieg / Rüstung",
+"sent": false
 }
 ],
 "last_summary": "2026-12-06"
