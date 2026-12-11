@@ -1,60 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-26T12:42:08+00:00",
-"rel": 5,
-"topic": "Konjunktur (US-BIP)",
-"sent": false
-},
-{
-"at": "2026-11-26T18:38:45+00:00",
-"rel": 6,
-"topic": "Rüstung / Verteidigungsausgaben",
-"sent": true
-},
-{
-"at": "2026-11-26T18:38:49+00:00",
-"rel": 5,
-"topic": "Konjunktur / Wirtschaftsdaten",
-"sent": false
-},
-{
-"at": "2026-11-26T18:38:51+00:00",
-"rel": 1,
-"topic": "Persönlich / Feiertag",
-"sent": false
-},
-{
-"at": "2026-11-26T18:38:59+00:00",
-"rel": 6,
-"topic": "Rüstung / Verteidigungsindustrie / Ukraine-Krieg",
-"sent": true
-},
-{
-"at": "2026-11-26T18:39:04+00:00",
-"rel": 3,
-"topic": "Konjunktur / Wirtschaftsdaten",
-"sent": false
-},
-{
-"at": "2026-11-26T18:41:08+00:00",
-"rel": 1,
-"topic": "Unklar / kein Textinhalt",
-"sent": false
-},
-{
-"at": "2026-11-26T19:01:14+00:00",
-"rel": 1,
-"topic": "Sonstiges (kein erkennbarer Inhalt)",
-"sent": false
-},
-{
-"at": "2026-11-26T21:30:28+00:00",
-"rel": 1,
-"topic": "Keine erkennbare Thematik (nur Bildhinweis)",
-"sent": false
-},
-{
 "at": "2026-11-27T10:44:49+00:00",
 "rel": 4,
 "topic": "Geopolitik / Öl und Energie (Irak)",
@@ -1072,6 +1018,18 @@
 "at": "2026-12-10T11:14:15+00:00",
 "rel": 6,
 "topic": "Geopolitik / Iran-Krieg / Rüstung",
+"sent": false
+},
+{
+"at": "2026-12-11T03:51:16+00:00",
+"rel": 8,
+"topic": "Fed/Zinsen",
+"sent": true
+},
+{
+"at": "2026-12-11T03:51:20+00:00",
+"rel": 6,
+"topic": "Fed/Zinsen",
 "sent": false
 }
 ],
