@@ -1,60 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-27T22:04:51+00:00",
-"rel": 1,
-"topic": "Unklar (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-11-27T22:04:53+00:00",
-"rel": 1,
-"topic": "Kein Textinhalt",
-"sent": false
-},
-{
-"at": "2026-11-28T14:23:50+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-11-28T14:23:53+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-11-28T14:23:55+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-11-28T14:23:58+00:00",
-"rel": 1,
-"topic": "Unbekannt (nur Bild)",
-"sent": false
-},
-{
-"at": "2026-11-28T14:24:01+00:00",
-"rel": 1,
-"topic": "Unklar (nur Bild-Hinweis)",
-"sent": false
-},
-{
-"at": "2026-11-28T14:24:04+00:00",
-"rel": 1,
-"topic": "Unklar (nur Bildhinweis, kein Text)",
-"sent": false
-},
-{
-"at": "2026-11-28T14:25:09+00:00",
-"rel": 2,
-"topic": "Golfprojekt / Gerichtsstreit (Potomac)",
-"sent": false
-},
-{
 "at": "2026-11-28T16:13:21+00:00",
 "rel": 1,
 "topic": "Kein Inhalt (nur Video-Link)",
@@ -976,6 +922,12 @@
 "at": "2026-12-11T20:37:14+00:00",
 "rel": 2,
 "topic": "Zeitumstellung (Sunshine Protection Act)",
+"sent": false
+},
+{
+"at": "2026-12-12T15:32:53+00:00",
+"rel": 2,
+"topic": "Wahlkampf / Politik (Kongress-Endorsement Louisiana)",
 "sent": false
 }
 ],
