@@ -1,24 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-28T16:13:21+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-11-28T19:12:57+00:00",
-"rel": 1,
-"topic": "Medien / Kritik an Berichterstattung",
-"sent": false
-},
-{
-"at": "2026-11-28T19:13:03+00:00",
-"rel": 2,
-"topic": "KI / Sprachstil, SEC",
-"sent": false
-},
-{
 "at": "2026-11-29T17:46:14+00:00",
 "rel": 1,
 "topic": "Persönlich / Kondolenz",
@@ -934,6 +916,60 @@
 "at": "2026-12-12T15:33:57+00:00",
 "rel": 2,
 "topic": "Wahlkampf / Politik",
+"sent": false
+},
+{
+"at": "2026-12-13T02:38:38+00:00",
+"rel": 1,
+"topic": "Persönlich / Humanitäres (Familie eines Mordopfers, Dank an Xi)",
+"sent": false
+},
+{
+"at": "2026-12-13T02:38:41+00:00",
+"rel": 1,
+"topic": "Persönlicher Angriff / Justiz (Strafrecht für Minderjährige)",
+"sent": false
+},
+{
+"at": "2026-12-13T02:38:44+00:00",
+"rel": 4,
+"topic": "Konjunktur / Inflation",
+"sent": false
+},
+{
+"at": "2026-12-13T02:38:46+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema",
+"sent": false
+},
+{
+"at": "2026-12-13T02:38:49+00:00",
+"rel": 1,
+"topic": "Unklar (nur Bildhinweise)",
+"sent": false
+},
+{
+"at": "2026-12-13T02:38:51+00:00",
+"rel": 2,
+"topic": "Persönlich / Politik (Namensgebung, Andrew Jackson)",
+"sent": false
+},
+{
+"at": "2026-12-13T02:38:54+00:00",
+"rel": 2,
+"topic": "Bauprojekte / Weißes Haus",
+"sent": false
+},
+{
+"at": "2026-12-13T02:38:56+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Video-Verweis)",
+"sent": false
+},
+{
+"at": "2026-12-13T02:38:58+00:00",
+"rel": 2,
+"topic": "Repost / Bauprojekt (Ballroom im Weißen Haus)",
 "sent": false
 }
 ],
