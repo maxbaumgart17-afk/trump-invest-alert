@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-29T17:46:14+00:00",
-"rel": 1,
-"topic": "Persönlich / Kondolenz",
-"sent": false
-},
-{
 "at": "2026-11-29T21:20:15+00:00",
 "rel": 4,
 "topic": "Sanktionen / Iran / Energie (Ölmarkt)",
@@ -1000,6 +994,12 @@
 "at": "2026-12-13T17:43:12+00:00",
 "rel": 3,
 "topic": "Handelsbeziehungen USA–China (Diplomatie)",
+"sent": false
+},
+{
+"at": "2026-12-13T19:44:28+00:00",
+"rel": 2,
+"topic": "Persönlich / Infrastruktur (Weißes Haus)",
 "sent": false
 }
 ],
