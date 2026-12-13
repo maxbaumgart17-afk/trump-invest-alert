@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-29T21:20:15+00:00",
-"rel": 4,
-"topic": "Sanktionen / Iran / Energie (Ölmarkt)",
-"sent": false
-},
-{
 "at": "2026-11-29T23:09:30+00:00",
 "rel": 2,
 "topic": "Medien / Rechtsstreit",
@@ -1000,6 +994,12 @@
 "at": "2026-12-13T19:44:28+00:00",
 "rel": 2,
 "topic": "Persönlich / Infrastruktur (Weißes Haus)",
+"sent": false
+},
+{
+"at": "2026-12-13T22:15:49+00:00",
+"rel": 3,
+"topic": "Konjunktur / Inflation",
 "sent": false
 }
 ],
