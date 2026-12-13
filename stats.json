@@ -989,6 +989,12 @@
 "rel": 1,
 "topic": "Kein Inhalt (nur Bild-Hinweis)",
 "sent": false
+},
+{
+"at": "2026-12-13T17:41:06+00:00",
+"rel": 1,
+"topic": "Sonstiges (kein Textinhalt)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-13"
