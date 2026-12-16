@@ -911,6 +911,42 @@
 "rel": 2,
 "topic": "Justiz / Persönliches Verfahren",
 "sent": false
+},
+{
+"at": "2026-12-16T20:25:15+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema",
+"sent": false
+},
+{
+"at": "2026-12-16T20:25:17+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-16T20:25:19+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (Bild-Post)",
+"sent": false
+},
+{
+"at": "2026-12-16T20:25:21+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-16T20:25:23+00:00",
+"rel": 1,
+"topic": "Sonstiges",
+"sent": false
+},
+{
+"at": "2026-12-16T20:25:26+00:00",
+"rel": 1,
+"topic": "Sonstiges (Repost ohne Inhalt)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-13"
