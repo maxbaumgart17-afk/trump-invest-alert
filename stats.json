@@ -1,54 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-11-30T15:53:16+00:00",
-"rel": 4,
-"topic": "Geopolitik, Sanktionen, Öl/Energie",
-"sent": false
-},
-{
-"at": "2026-12-01T06:35:20+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-02T03:33:23+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt (nur Video-Hinweis)",
-"sent": false
-},
-{
-"at": "2026-12-02T03:33:26+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Video-Verweis)",
-"sent": false
-},
-{
-"at": "2026-12-02T03:33:28+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Video-Verweis)",
-"sent": false
-},
-{
-"at": "2026-12-02T03:33:33+00:00",
-"rel": 4,
-"topic": "Geopolitik / Öl (Irak)",
-"sent": false
-},
-{
-"at": "2026-12-02T03:33:39+00:00",
-"rel": 6,
-"topic": "Regulierung / Genehmigungsverfahren (Permitting Reform)",
-"sent": false
-},
-{
-"at": "2026-12-02T04:52:50+00:00",
-"rel": 6,
-"topic": "Zölle und Handelspolitik",
-"sent": false
-},
-{
 "at": "2026-12-03T03:06:37+00:00",
 "rel": 2,
 "topic": "Politik / Lokale Verwaltung (Flughafen-Namensstreit)",
@@ -952,6 +904,12 @@
 "at": "2026-12-14T11:12:56+00:00",
 "rel": 1,
 "topic": "Kein Inhalt (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-16T15:19:10+00:00",
+"rel": 2,
+"topic": "Justiz / Persönliches Verfahren",
 "sent": false
 }
 ],
