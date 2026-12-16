@@ -953,6 +953,18 @@
 "rel": 1,
 "topic": "Unklar (kein Textinhalt)",
 "sent": false
+},
+{
+"at": "2026-12-16T23:38:02+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Video-Verweis)",
+"sent": false
+},
+{
+"at": "2026-12-16T23:38:05+00:00",
+"rel": 2,
+"topic": "Repost ohne erkennbaren Inhalt",
+"sent": false
 }
 ],
 "last_summary": "2026-12-13"
