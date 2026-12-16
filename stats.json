@@ -977,6 +977,12 @@
 "rel": 4,
 "topic": "Geopolitik (Ukraine/Russland), Friedensverhandlungen",
 "sent": false
+},
+{
+"at": "2026-12-16T23:51:26+00:00",
+"rel": 6,
+"topic": "KI / Unternehmen (Super Intelligence Accord)",
+"sent": true
 }
 ],
 "last_summary": "2026-12-13"
