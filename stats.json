@@ -1,30 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-03T03:06:37+00:00",
-"rel": 2,
-"topic": "Politik / Lokale Verwaltung (Flughafen-Namensstreit)",
-"sent": false
-},
-{
-"at": "2026-12-03T03:06:46+00:00",
-"rel": 6,
-"topic": "Rüstung / Militärhaushalt",
-"sent": true
-},
-{
-"at": "2026-12-03T03:06:48+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-12-03T03:06:51+00:00",
-"rel": 2,
-"topic": "Begnadigung / Kultur",
-"sent": false
-},
-{
 "at": "2026-12-04T04:33:57+00:00",
 "rel": 1,
 "topic": "Persönlich / Nobelpreis (kein Wirtschaftsbezug)",
@@ -983,6 +959,18 @@
 "rel": 6,
 "topic": "KI / Unternehmen (Super Intelligence Accord)",
 "sent": true
+},
+{
+"at": "2026-12-17T12:14:05+00:00",
+"rel": 2,
+"topic": "Trump Accounts (Kinder-Investmentkonten), App-Werbung",
+"sent": false
+},
+{
+"at": "2026-12-17T12:14:10+00:00",
+"rel": 3,
+"topic": "Trump Accounts (Sparprogramm)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-13"
