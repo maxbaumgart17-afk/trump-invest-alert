@@ -1,54 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-04T13:57:06+00:00",
-"rel": 2,
-"topic": "Innenpolitik / Migration",
-"sent": false
-},
-{
-"at": "2026-12-04T13:57:09+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-04T13:57:13+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-04T13:57:15+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-04T13:57:18+00:00",
-"rel": 2,
-"topic": "Allgemein / Wahlkampf-Stil",
-"sent": false
-},
-{
-"at": "2026-12-04T13:57:21+00:00",
-"rel": 1,
-"topic": "Unklar / kein Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-04T13:57:23+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-12-04T13:57:28+00:00",
-"rel": 1,
-"topic": "Migration / Grenzpolitik",
-"sent": false
-},
-{
 "at": "2026-12-04T18:28:05+00:00",
 "rel": 7,
 "topic": "Halbleiter / Industriepolitik / Investitionen",
@@ -976,6 +928,12 @@
 "at": "2026-12-18T12:11:50+00:00",
 "rel": 2,
 "topic": "Kuba-Politik / Begnadigungen",
+"sent": false
+},
+{
+"at": "2026-12-18T16:19:48+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Bildhinweis)",
 "sent": false
 }
 ],
