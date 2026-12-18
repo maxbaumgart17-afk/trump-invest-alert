@@ -1,84 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-04T04:33:57+00:00",
-"rel": 1,
-"topic": "Persönlich / Nobelpreis (kein Wirtschaftsbezug)",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:02+00:00",
-"rel": 5,
-"topic": "Geopolitik / Verteidigung / Iran-Konflikt",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:08+00:00",
-"rel": 6,
-"topic": "Unternehmen / Regulierung / KI-Chips",
-"sent": true
-},
-{
-"at": "2026-12-04T04:34:13+00:00",
-"rel": 2,
-"topic": "Persönlicher Angriff / Wahlkampf",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:18+00:00",
-"rel": 5,
-"topic": "Rüstung / Verteidigungsausgaben",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:22+00:00",
-"rel": 2,
-"topic": "Bauprojekt / Spenden (White House Ballroom)",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:24+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Video-Verweis)",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:27+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Video-Verweis)",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:29+00:00",
-"rel": 1,
-"topic": "Retweet ohne Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:32+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:34+00:00",
-"rel": 2,
-"topic": "Sonstiges (Repost ohne erkennbaren Inhalt)",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:37+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-12-04T04:34:39+00:00",
-"rel": 1,
-"topic": "Sonstiges (Repost ohne Inhalt)",
-"sent": false
-},
-{
 "at": "2026-12-04T13:57:06+00:00",
 "rel": 2,
 "topic": "Innenpolitik / Migration",
@@ -1024,6 +946,36 @@
 "at": "2026-12-17T20:36:55+00:00",
 "rel": 2,
 "topic": "Kriminalität / Innenpolitik",
+"sent": false
+},
+{
+"at": "2026-12-18T12:11:40+00:00",
+"rel": 2,
+"topic": "Wahlen / Politik (Repräsentantenhaus)",
+"sent": false
+},
+{
+"at": "2026-12-18T12:11:42+00:00",
+"rel": 1,
+"topic": "Außenpolitik / Kanada / COVID-Protest",
+"sent": false
+},
+{
+"at": "2026-12-18T12:11:45+00:00",
+"rel": 1,
+"topic": "Einwanderung / Innenpolitik",
+"sent": false
+},
+{
+"at": "2026-12-18T12:11:47+00:00",
+"rel": 2,
+"topic": "Epstein-Akten / Justiz (kein Marktbezug)",
+"sent": false
+},
+{
+"at": "2026-12-18T12:11:50+00:00",
+"rel": 2,
+"topic": "Kuba-Politik / Begnadigungen",
 "sent": false
 }
 ],
