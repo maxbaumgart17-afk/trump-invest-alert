@@ -935,6 +935,12 @@
 "rel": 1,
 "topic": "Kein erkennbares Thema (nur Bildhinweis)",
 "sent": false
+},
+{
+"at": "2026-12-18T16:36:03+00:00",
+"rel": 3,
+"topic": "Agrarpolitik / Gesetzgebung (Farm Bill)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-13"
