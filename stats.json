@@ -1,54 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-04T18:28:05+00:00",
-"rel": 7,
-"topic": "Halbleiter / Industriepolitik / Investitionen",
-"sent": true
-},
-{
-"at": "2026-12-04T18:30:11+00:00",
-"rel": 2,
-"topic": "Kultur / Infrastruktur (Kennedy Center)",
-"sent": false
-},
-{
-"at": "2026-12-04T18:43:19+00:00",
-"rel": 1,
-"topic": "Persönlich / Justiz (John Bolton)",
-"sent": false
-},
-{
-"at": "2026-12-04T19:40:29+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-12-04T19:40:34+00:00",
-"rel": 5,
-"topic": "Infrastruktur / Bauwirtschaft",
-"sent": false
-},
-{
-"at": "2026-12-05T02:40:15+00:00",
-"rel": 2,
-"topic": "Kultur / Justiz (Kennedy Center)",
-"sent": false
-},
-{
-"at": "2026-12-05T03:47:42+00:00",
-"rel": 1,
-"topic": "Persönlicher Angriff / Wahlkampf",
-"sent": false
-},
-{
-"at": "2026-12-05T04:17:49+00:00",
-"rel": 1,
-"topic": "Personalie (Regierung/Pressestelle)",
-"sent": false
-},
-{
 "at": "2026-12-05T16:29:01+00:00",
 "rel": 1,
 "topic": "Sonstiges (kein Textinhalt)",
@@ -958,6 +910,12 @@
 "at": "2026-12-18T18:10:26+00:00",
 "rel": 1,
 "topic": "Sonstiges (Repost ohne eigenen Inhalt)",
+"sent": false
+},
+{
+"at": "2026-12-19T12:12:13+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema",
 "sent": false
 }
 ],
