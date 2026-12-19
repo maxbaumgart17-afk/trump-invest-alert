@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-05T22:52:31+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
 "at": "2026-12-06T12:16:27+00:00",
 "rel": 1,
 "topic": "Politik / Innenpolitik (Russland-Untersuchung)",
@@ -886,6 +880,18 @@
 "at": "2026-12-19T22:37:56+00:00",
 "rel": 1,
 "topic": "Kein Inhalt (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-19T23:28:04+00:00",
+"rel": 1,
+"topic": "Sonstiges (kein Inhalt)",
+"sent": false
+},
+{
+"at": "2026-12-19T23:28:07+00:00",
+"rel": 2,
+"topic": "Repost (Inhalt unbekannt)",
 "sent": false
 }
 ],
