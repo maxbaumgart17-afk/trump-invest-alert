@@ -1,18 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-05T20:55:27+00:00",
-"rel": 2,
-"topic": "Justiz / Innenpolitik",
-"sent": false
-},
-{
-"at": "2026-12-05T20:55:30+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
 "at": "2026-12-05T21:05:35+00:00",
 "rel": 1,
 "topic": "Nicht bewertbar (nur Bildhinweis)",
@@ -928,6 +916,24 @@
 "at": "2026-12-19T20:24:26+00:00",
 "rel": 1,
 "topic": "Kein erkennbares Thema",
+"sent": false
+},
+{
+"at": "2026-12-19T20:56:34+00:00",
+"rel": 2,
+"topic": "Innenpolitik / Geheimdienste / Justiz",
+"sent": false
+},
+{
+"at": "2026-12-19T20:56:36+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-19T20:56:39+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Bildhinweis)",
 "sent": false
 }
 ],
