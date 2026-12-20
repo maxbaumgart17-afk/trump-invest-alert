@@ -1,48 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-06T12:50:35+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Themenbezug (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-12-06T12:50:38+00:00",
-"rel": 1,
-"topic": "Sonstiges (Repost ohne eigenen Text)",
-"sent": false
-},
-{
-"at": "2026-12-06T14:04:48+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
-"at": "2026-12-06T14:05:53+00:00",
-"rel": 1,
-"topic": "Sonstiges (Repost ohne erkennbaren Inhalt)",
-"sent": false
-},
-{
-"at": "2026-12-06T14:06:57+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Video-Hinweis)",
-"sent": false
-},
-{
-"at": "2026-12-06T14:07:05+00:00",
-"rel": 1,
-"topic": "Sonstiges (Repost ohne erkennbaren Inhalt)",
-"sent": false
-},
-{
-"at": "2026-12-06T15:17:22+00:00",
-"rel": 7,
-"topic": "Fed/Zinsen",
-"sent": true
-},
-{
 "at": "2026-12-06T18:52:08+00:00",
 "rel": 1,
 "topic": "Sonstiges (kein Text, nur Video)",
@@ -916,6 +874,12 @@
 "at": "2026-12-20T12:16:48+00:00",
 "rel": 2,
 "topic": "Repost ohne erkennbaren Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-20T18:22:28+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt (nur Bild-Platzhalter)",
 "sent": false
 }
 ],
