@@ -1,36 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-06T23:40:20+00:00",
-"rel": 1,
-"topic": "Kein Thema erkennbar (nur Videohinweis)",
-"sent": false
-},
-{
-"at": "2026-12-06T23:40:23+00:00",
-"rel": 2,
-"topic": "Repost ohne eigenen Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-06T23:41:27+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-06T23:41:30+00:00",
-"rel": 2,
-"topic": "Weiterleitung (RT) ohne erkennbaren Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-06T23:41:34+00:00",
-"rel": 2,
-"topic": "Kriminalität / Stadtpolitik (New York, Chicago, LA)",
-"sent": false
-},
-{
 "at": "2026-12-07T00:06:40+00:00",
 "rel": 1,
 "topic": "Persönlicher Angriff / Wahlkampf",
@@ -850,6 +820,12 @@
 "at": "2026-12-20T23:36:40+00:00",
 "rel": 1,
 "topic": "Sonstiges / kein Textinhalt",
+"sent": false
+},
+{
+"at": "2026-12-20T23:47:03+00:00",
+"rel": 1,
+"topic": "Sonstiges (kein inhaltlicher Text)",
 "sent": false
 }
 ],
