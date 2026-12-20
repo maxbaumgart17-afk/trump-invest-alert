@@ -1,60 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-06T18:52:08+00:00",
-"rel": 1,
-"topic": "Sonstiges (kein Text, nur Video)",
-"sent": false
-},
-{
-"at": "2026-12-06T18:52:11+00:00",
-"rel": 1,
-"topic": "Sonstiges / persönlich",
-"sent": false
-},
-{
-"at": "2026-12-06T18:52:13+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
-"at": "2026-12-06T18:52:16+00:00",
-"rel": 1,
-"topic": "Sonstiges (Repost ohne eigenen Inhalt)",
-"sent": false
-},
-{
-"at": "2026-12-06T18:52:19+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Videohinweis)",
-"sent": false
-},
-{
-"at": "2026-12-06T18:52:22+00:00",
-"rel": 2,
-"topic": "Unklar (Retweet ohne Text)",
-"sent": false
-},
-{
-"at": "2026-12-06T18:52:24+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-12-06T18:52:27+00:00",
-"rel": 2,
-"topic": "Repost ohne eigenen Text",
-"sent": false
-},
-{
-"at": "2026-12-06T18:52:30+00:00",
-"rel": 1,
-"topic": "Gedenken / Sicherheitspolitik",
-"sent": false
-},
-{
 "at": "2026-12-06T20:00:41+00:00",
 "rel": 1,
 "topic": "Kein Thema erkennbar (nur Videoverweis)",
@@ -880,6 +826,12 @@
 "at": "2026-12-20T18:22:28+00:00",
 "rel": 1,
 "topic": "Kein erkennbarer Inhalt (nur Bild-Platzhalter)",
+"sent": false
+},
+{
+"at": "2026-12-20T19:26:39+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt",
 "sent": false
 }
 ],
