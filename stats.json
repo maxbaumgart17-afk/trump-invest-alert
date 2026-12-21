@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-07T03:39:58+00:00",
-"rel": 3,
-"topic": "Trump Accounts / Sparen und Vermögensaufbau",
-"sent": false
-},
-{
 "at": "2026-12-07T04:24:06+00:00",
 "rel": 1,
 "topic": "Sport / persönliches Lob",
@@ -796,6 +790,18 @@
 "at": "2026-12-21T02:53:38+00:00",
 "rel": 1,
 "topic": "Wahlen / Politik",
+"sent": false
+},
+{
+"at": "2026-12-21T04:06:52+00:00",
+"rel": 2,
+"topic": "Justiz / Innenpolitik (Jack Smith, Senat-Bericht)",
+"sent": false
+},
+{
+"at": "2026-12-21T04:06:55+00:00",
+"rel": 2,
+"topic": "Wahlen / Einwanderung / Betrug",
 "sent": false
 }
 ],
