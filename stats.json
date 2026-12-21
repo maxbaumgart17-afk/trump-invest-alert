@@ -803,6 +803,18 @@
 "rel": 2,
 "topic": "Wahlen / Einwanderung / Betrug",
 "sent": false
+},
+{
+"at": "2026-12-21T04:08:00+00:00",
+"rel": 4,
+"topic": "Regulierung / Deregulierung",
+"sent": false
+},
+{
+"at": "2026-12-21T04:08:02+00:00",
+"rel": 2,
+"topic": "Geheimdienste / Wahlbeeinflussung",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
