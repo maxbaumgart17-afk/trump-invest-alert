@@ -803,6 +803,30 @@
 "rel": 5,
 "topic": "Rüstung / Geopolitik (Iran-Krieg)",
 "sent": false
+},
+{
+"at": "2026-12-21T22:28:43+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-21T22:28:45+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema",
+"sent": false
+},
+{
+"at": "2026-12-21T22:28:47+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-21T22:28:49+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
