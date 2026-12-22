@@ -755,6 +755,12 @@
 "rel": 2,
 "topic": "Immobilien / Regierungsgebäude (Weißes Haus)",
 "sent": false
+},
+{
+"at": "2026-12-22T17:33:12+00:00",
+"rel": 4,
+"topic": "Außenpolitik / Iran-Blockade / Rüstung",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
