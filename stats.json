@@ -881,6 +881,18 @@
 "rel": 2,
 "topic": "Repost ohne erkennbaren Inhalt",
 "sent": false
+},
+{
+"at": "2026-12-23T04:01:12+00:00",
+"rel": 1,
+"topic": "Sonstiges (kein Inhalt)",
+"sent": false
+},
+{
+"at": "2026-12-23T04:01:15+00:00",
+"rel": 2,
+"topic": "Sonstiges (Weiterleitung)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
