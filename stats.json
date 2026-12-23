@@ -737,6 +737,18 @@
 "rel": 2,
 "topic": "Personalie (Weißes Haus / Energiepolitik)",
 "sent": false
+},
+{
+"at": "2026-12-23T03:32:57+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Video-Hinweis)",
+"sent": false
+},
+{
+"at": "2026-12-23T03:32:59+00:00",
+"rel": 1,
+"topic": "Persönlich / Wahlkampf",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
