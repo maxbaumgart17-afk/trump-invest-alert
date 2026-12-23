@@ -749,6 +749,18 @@
 "rel": 1,
 "topic": "Persönlich / Wahlkampf",
 "sent": false
+},
+{
+"at": "2026-12-23T03:34:02+00:00",
+"rel": 1,
+"topic": "Kein Textinhalt (nur Video)",
+"sent": false
+},
+{
+"at": "2026-12-23T03:34:05+00:00",
+"rel": 1,
+"topic": "Repost ohne eigenen Inhalt",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
