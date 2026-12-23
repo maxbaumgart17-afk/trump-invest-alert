@@ -1,30 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-09T22:13:34+00:00",
-"rel": 2,
-"topic": "Wahlkampf / Endorsement",
-"sent": false
-},
-{
-"at": "2026-12-09T22:13:37+00:00",
-"rel": 2,
-"topic": "Wahlkampf / Politische Unterstützung",
-"sent": false
-},
-{
-"at": "2026-12-09T22:13:39+00:00",
-"rel": 1,
-"topic": "Wahlkampf / Parteiinterna",
-"sent": false
-},
-{
-"at": "2026-12-09T22:13:46+00:00",
-"rel": 6,
-"topic": "Fed/Zinsen",
-"sent": false
-},
-{
 "at": "2026-12-10T00:00:08+00:00",
 "rel": 5,
 "topic": "Geopolitik / Iran-Krieg",
@@ -904,6 +880,12 @@
 "at": "2026-12-23T14:26:15+00:00",
 "rel": 1,
 "topic": "Persönlich / Nachruf (Clint Eastwood)",
+"sent": false
+},
+{
+"at": "2026-12-23T22:28:16+00:00",
+"rel": 4,
+"topic": "Landwirtschaft / Agrarpolitik",
 "sent": false
 }
 ],
