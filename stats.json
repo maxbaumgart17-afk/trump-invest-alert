@@ -833,6 +833,24 @@
 "rel": 1,
 "topic": "Unklar (nur Bildhinweis, kein Text)",
 "sent": false
+},
+{
+"at": "2026-12-23T03:47:46+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-23T03:47:48+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-23T03:47:51+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Bildhinweis)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
