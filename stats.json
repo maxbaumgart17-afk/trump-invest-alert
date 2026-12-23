@@ -893,6 +893,12 @@
 "rel": 2,
 "topic": "Sonstiges (Weiterleitung)",
 "sent": false
+},
+{
+"at": "2026-12-23T04:02:19+00:00",
+"rel": 1,
+"topic": "Unklar (kein Textinhalt)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
