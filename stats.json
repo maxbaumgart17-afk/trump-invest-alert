@@ -869,6 +869,18 @@
 "rel": 2,
 "topic": "Sonstiges (Repost ohne eigenen Text)",
 "sent": false
+},
+{
+"at": "2026-12-23T03:58:06+00:00",
+"rel": 1,
+"topic": "Kein Textinhalt (nur Video-Verweis)",
+"sent": false
+},
+{
+"at": "2026-12-23T03:58:08+00:00",
+"rel": 2,
+"topic": "Repost ohne erkennbaren Inhalt",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
