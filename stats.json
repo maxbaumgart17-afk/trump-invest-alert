@@ -1,18 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-09T00:48:54+00:00",
-"rel": 1,
-"topic": "Wahlkampf / Personalie",
-"sent": false
-},
-{
-"at": "2026-12-09T00:49:58+00:00",
-"rel": 2,
-"topic": "Personalie Weißes Haus",
-"sent": false
-},
-{
 "at": "2026-12-09T22:13:34+00:00",
 "rel": 2,
 "topic": "Wahlkampf / Endorsement",
@@ -742,6 +730,12 @@
 "at": "2026-12-23T00:43:16+00:00",
 "rel": 1,
 "topic": "Unklar (nur Bilder)",
+"sent": false
+},
+{
+"at": "2026-12-23T03:27:52+00:00",
+"rel": 2,
+"topic": "Personalie (Weißes Haus / Energiepolitik)",
 "sent": false
 }
 ],
