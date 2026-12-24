@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-10T00:00:08+00:00",
-"rel": 5,
-"topic": "Geopolitik / Iran-Krieg",
-"sent": false
-},
-{
 "at": "2026-12-10T11:11:48+00:00",
 "rel": 1,
 "topic": "Kein Thema erkennbar",
@@ -905,6 +899,12 @@
 "rel": 6,
 "topic": "Unternehmen (Boeing)",
 "sent": true
+},
+{
+"at": "2026-12-24T01:21:13+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
