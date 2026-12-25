@@ -857,6 +857,12 @@
 "rel": 2,
 "topic": "Geopolitik (Russland-Ukraine)",
 "sent": false
+},
+{
+"at": "2026-12-25T14:02:09+00:00",
+"rel": 1,
+"topic": "Persönlich/Feiertag",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
