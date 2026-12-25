@@ -1,18 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-11T03:51:16+00:00",
-"rel": 8,
-"topic": "Fed/Zinsen",
-"sent": true
-},
-{
-"at": "2026-12-11T03:51:20+00:00",
-"rel": 6,
-"topic": "Fed/Zinsen",
-"sent": false
-},
-{
 "at": "2026-12-11T20:37:10+00:00",
 "rel": 5,
 "topic": "Geopolitik / Russland-Ukraine-Krieg",
@@ -863,6 +851,12 @@
 "rel": 6,
 "topic": "Zölle / Rohstoffe (Kohle)",
 "sent": true
+},
+{
+"at": "2026-12-25T11:01:31+00:00",
+"rel": 2,
+"topic": "Geopolitik (Russland-Ukraine)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
