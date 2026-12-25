@@ -881,6 +881,24 @@
 "rel": 5,
 "topic": "Fed/Zinsen",
 "sent": false
+},
+{
+"at": "2026-12-25T18:59:47+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (Video-Link ohne Text)",
+"sent": false
+},
+{
+"at": "2026-12-25T18:59:49+00:00",
+"rel": 1,
+"topic": "Wahlkampf/Persönliches (Weihnachtsgruß)",
+"sent": false
+},
+{
+"at": "2026-12-25T18:59:52+00:00",
+"rel": 2,
+"topic": "Kriminalität / Innenpolitik / Migration",
+"sent": false
 }
 ],
 "last_summary": "2026-12-20"
