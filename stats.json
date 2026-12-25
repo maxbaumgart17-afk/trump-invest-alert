@@ -857,6 +857,12 @@
 "rel": 1,
 "topic": "Sonstiges / kein Inhalt",
 "sent": false
+},
+{
+"at": "2026-12-25T00:08:53+00:00",
+"rel": 6,
+"topic": "Zölle / Rohstoffe (Kohle)",
+"sent": true
 }
 ],
 "last_summary": "2026-12-20"
