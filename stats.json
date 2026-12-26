@@ -1,18 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-11T20:37:10+00:00",
-"rel": 5,
-"topic": "Geopolitik / Russland-Ukraine-Krieg",
-"sent": false
-},
-{
-"at": "2026-12-11T20:37:14+00:00",
-"rel": 2,
-"topic": "Zeitumstellung (Sunshine Protection Act)",
-"sent": false
-},
-{
 "at": "2026-12-12T15:32:53+00:00",
 "rel": 2,
 "topic": "Wahlkampf / Politik (Kongress-Endorsement Louisiana)",
@@ -898,6 +886,12 @@
 "at": "2026-12-25T18:59:52+00:00",
 "rel": 2,
 "topic": "Kriminalität / Innenpolitik / Migration",
+"sent": false
+},
+{
+"at": "2026-12-26T00:46:41+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (nur Bildhinweis)",
 "sent": false
 }
 ],
