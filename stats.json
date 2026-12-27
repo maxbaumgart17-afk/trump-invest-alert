@@ -827,6 +827,18 @@
 "rel": 1,
 "topic": "Kein Inhalt (nur Bildhinweis)",
 "sent": false
+},
+{
+"at": "2026-12-27T21:27:53+00:00",
+"rel": 7,
+"topic": "Fed/Zinsen",
+"sent": false
+},
+{
+"at": "2026-12-27T21:28:04+00:00",
+"rel": 7,
+"topic": "Handel/China, Exportkontrollen, Halbleiter",
+"sent": true
 }
 ],
 "last_summary": "2026-12-27"
