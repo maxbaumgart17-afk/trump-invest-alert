@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-14T11:12:56+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Bildhinweis)",
-"sent": false
-},
-{
 "at": "2026-12-16T15:19:10+00:00",
 "rel": 2,
 "topic": "Justiz / Persönliches Verfahren",
@@ -922,6 +916,12 @@
 "at": "2026-12-28T07:12:13+00:00",
 "rel": 6,
 "topic": "Geopolitik / Militär (Cuba)",
+"sent": false
+},
+{
+"at": "2026-12-28T13:30:58+00:00",
+"rel": 4,
+"topic": "Sanktionen / Außenpolitik (Kuba)",
 "sent": false
 }
 ],
