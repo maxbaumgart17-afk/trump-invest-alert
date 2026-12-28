@@ -839,6 +839,18 @@
 "rel": 1,
 "topic": "Kultur / Eigenwerbung",
 "sent": false
+},
+{
+"at": "2026-12-28T05:31:29+00:00",
+"rel": 2,
+"topic": "Eigenwerbung / Link zu Artikel",
+"sent": false
+},
+{
+"at": "2026-12-28T05:31:33+00:00",
+"rel": 3,
+"topic": "Konjunktur / Konsum",
+"sent": false
 }
 ],
 "last_summary": "2026-12-27"
