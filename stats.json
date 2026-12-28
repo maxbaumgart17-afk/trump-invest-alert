@@ -857,6 +857,30 @@
 "rel": 2,
 "topic": "Medien/Rechtsstreit",
 "sent": false
+},
+{
+"at": "2026-12-28T07:06:45+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-28T07:06:47+00:00",
+"rel": 1,
+"topic": "Kein Textinhalt (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-28T07:06:49+00:00",
+"rel": 1,
+"topic": "Unklar (nur Bild)",
+"sent": false
+},
+{
+"at": "2026-12-28T07:06:51+00:00",
+"rel": 1,
+"topic": "Kein Textinhalt (nur Bild-Hinweis)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-27"
