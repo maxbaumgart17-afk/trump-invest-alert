@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-13T22:15:49+00:00",
-"rel": 3,
-"topic": "Konjunktur / Inflation",
-"sent": false
-},
-{
 "at": "2026-12-14T11:12:56+00:00",
 "rel": 1,
 "topic": "Kein Inhalt (nur Bildhinweis)",
@@ -839,6 +833,12 @@
 "rel": 7,
 "topic": "Handel/China, Exportkontrollen, Halbleiter",
 "sent": true
+},
+{
+"at": "2026-12-28T02:06:50+00:00",
+"rel": 1,
+"topic": "Kultur / Eigenwerbung",
+"sent": false
 }
 ],
 "last_summary": "2026-12-27"
