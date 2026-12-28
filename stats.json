@@ -851,6 +851,12 @@
 "rel": 3,
 "topic": "Konjunktur / Konsum",
 "sent": false
+},
+{
+"at": "2026-12-28T05:33:37+00:00",
+"rel": 2,
+"topic": "Medien/Rechtsstreit",
+"sent": false
 }
 ],
 "last_summary": "2026-12-27"
