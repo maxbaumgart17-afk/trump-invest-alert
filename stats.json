@@ -947,6 +947,18 @@
 "rel": 1,
 "topic": "Kein erkennbarer Inhalt",
 "sent": false
+},
+{
+"at": "2026-12-29T12:09:19+00:00",
+"rel": 1,
+"topic": "Kein erkennbarer Themenbezug",
+"sent": false
+},
+{
+"at": "2026-12-29T12:09:22+00:00",
+"rel": 2,
+"topic": "Repost (kein erkennbarer Inhalt)",
+"sent": false
 }
 ],
 "last_summary": "2026-12-27"
