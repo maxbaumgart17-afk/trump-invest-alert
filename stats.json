@@ -1,54 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-16T15:19:10+00:00",
-"rel": 2,
-"topic": "Justiz / Persönliches Verfahren",
-"sent": false
-},
-{
-"at": "2026-12-16T20:25:15+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema",
-"sent": false
-},
-{
-"at": "2026-12-16T20:25:17+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-12-16T20:25:19+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (Bild-Post)",
-"sent": false
-},
-{
-"at": "2026-12-16T20:25:21+00:00",
-"rel": 1,
-"topic": "Kein Inhalt (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-12-16T20:25:23+00:00",
-"rel": 1,
-"topic": "Sonstiges",
-"sent": false
-},
-{
-"at": "2026-12-16T20:25:26+00:00",
-"rel": 1,
-"topic": "Sonstiges (Repost ohne Inhalt)",
-"sent": false
-},
-{
-"at": "2026-12-16T22:03:46+00:00",
-"rel": 1,
-"topic": "Unklar (kein Textinhalt)",
-"sent": false
-},
-{
 "at": "2026-12-16T23:38:02+00:00",
 "rel": 1,
 "topic": "Kein erkennbares Thema (nur Video-Verweis)",
@@ -1024,6 +976,12 @@
 "at": "2026-12-30T13:52:53+00:00",
 "rel": 5,
 "topic": "Geopolitik, Russland/Ukraine, Sanktionen",
+"sent": false
+},
+{
+"at": "2026-12-30T22:59:21+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Bildhinweis)",
 "sent": false
 }
 ],
