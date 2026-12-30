@@ -1007,6 +1007,18 @@
 "rel": 1,
 "topic": "Sonstiges",
 "sent": false
+},
+{
+"at": "2026-12-30T04:21:10+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema (Video-Link ohne Text)",
+"sent": false
+},
+{
+"at": "2026-12-30T04:21:13+00:00",
+"rel": 1,
+"topic": "Repost ohne Inhalt",
+"sent": false
 }
 ],
 "last_summary": "2026-12-27"
