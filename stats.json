@@ -1,60 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-17T12:14:05+00:00",
-"rel": 2,
-"topic": "Trump Accounts (Kinder-Investmentkonten), App-Werbung",
-"sent": false
-},
-{
-"at": "2026-12-17T12:14:10+00:00",
-"rel": 3,
-"topic": "Trump Accounts (Sparprogramm)",
-"sent": false
-},
-{
-"at": "2026-12-17T12:15:19+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt (nur Video-Link)",
-"sent": false
-},
-{
-"at": "2026-12-17T12:15:22+00:00",
-"rel": 1,
-"topic": "Repost ohne Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-17T12:16:26+00:00",
-"rel": 1,
-"topic": "Sonstiges / kein Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-17T12:16:29+00:00",
-"rel": 1,
-"topic": "Repost ohne eigenen Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-17T12:28:36+00:00",
-"rel": 2,
-"topic": "Migration / Grenzschutz",
-"sent": false
-},
-{
-"at": "2026-12-17T12:28:40+00:00",
-"rel": 4,
-"topic": "Handelsabkommen / Agrarhandel",
-"sent": false
-},
-{
-"at": "2026-12-17T13:19:48+00:00",
-"rel": 2,
-"topic": "Epstein-Akten / Justiz / Gesetzgebung (Veto)",
-"sent": false
-},
-{
 "at": "2026-12-17T15:04:35+00:00",
 "rel": 2,
 "topic": "Innenpolitik / Justiz (Epstein-Gesetz)",
@@ -964,6 +910,12 @@
 "at": "2026-12-31T02:55:40+00:00",
 "rel": 1,
 "topic": "Sonstiges / Repost ohne Inhalt",
+"sent": false
+},
+{
+"at": "2026-12-31T14:09:04+00:00",
+"rel": 1,
+"topic": "Kein Textinhalt (nur Bildhinweis)",
 "sent": false
 }
 ],
