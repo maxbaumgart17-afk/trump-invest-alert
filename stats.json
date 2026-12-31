@@ -1,12 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-17T15:04:35+00:00",
-"rel": 2,
-"topic": "Innenpolitik / Justiz (Epstein-Gesetz)",
-"sent": false
-},
-{
 "at": "2026-12-17T20:36:55+00:00",
 "rel": 2,
 "topic": "Kriminalität / Innenpolitik",
@@ -916,6 +910,18 @@
 "at": "2026-12-31T14:09:04+00:00",
 "rel": 1,
 "topic": "Kein Textinhalt (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-31T18:53:43+00:00",
+"rel": 1,
+"topic": "Kein Inhalt (nur Bildhinweis)",
+"sent": false
+},
+{
+"at": "2026-12-31T18:53:45+00:00",
+"rel": 1,
+"topic": "Kein erkennbares Thema",
 "sent": false
 }
 ],
