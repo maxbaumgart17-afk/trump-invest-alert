@@ -923,6 +923,18 @@
 "rel": 1,
 "topic": "Kein erkennbares Thema",
 "sent": false
+},
+{
+"at": "2026-12-31T19:28:53+00:00",
+"rel": 2,
+"topic": "Allgemein / Politik",
+"sent": false
+},
+{
+"at": "2026-12-31T19:28:56+00:00",
+"rel": 2,
+"topic": "Politik / Medien / Iran-Krieg",
+"sent": false
 }
 ],
 "last_summary": "2026-12-27"
