@@ -1,36 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-18T16:19:48+00:00",
-"rel": 1,
-"topic": "Kein erkennbares Thema (nur Bildhinweis)",
-"sent": false
-},
-{
-"at": "2026-12-18T16:36:03+00:00",
-"rel": 3,
-"topic": "Agrarpolitik / Gesetzgebung (Farm Bill)",
-"sent": false
-},
-{
-"at": "2026-12-18T17:56:17+00:00",
-"rel": 1,
-"topic": "Kein erkennbarer Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-18T18:10:23+00:00",
-"rel": 1,
-"topic": "Sonstiges / kein Inhalt",
-"sent": false
-},
-{
-"at": "2026-12-18T18:10:26+00:00",
-"rel": 1,
-"topic": "Sonstiges (Repost ohne eigenen Inhalt)",
-"sent": false
-},
-{
 "at": "2026-12-19T12:12:13+00:00",
 "rel": 1,
 "topic": "Kein erkennbares Thema",
@@ -922,6 +892,12 @@
 "at": "2027-01-01T15:55:15+00:00",
 "rel": 2,
 "topic": "Allgemein / Neujahrsgruß",
+"sent": false
+},
+{
+"at": "2027-01-01T18:44:25+00:00",
+"rel": 1,
+"topic": "Sonstiges (kein Inhalt)",
 "sent": false
 }
 ],
