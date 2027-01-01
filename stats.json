@@ -905,6 +905,12 @@
 "rel": 1,
 "topic": "Persönlich / Lob (kein Wirtschaftsbezug)",
 "sent": false
+},
+{
+"at": "2027-01-01T23:31:41+00:00",
+"rel": 9,
+"topic": "Militär/Geopolitik, Iran, Energie (Hormus)",
+"sent": true
 }
 ],
 "last_summary": "2026-12-27"
