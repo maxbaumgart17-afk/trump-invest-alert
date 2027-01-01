@@ -935,6 +935,12 @@
 "rel": 2,
 "topic": "Personalie / UN-Diplomatie",
 "sent": false
+},
+{
+"at": "2027-01-01T00:01:31+00:00",
+"rel": 3,
+"topic": "Sanktionen / Kuba-Politik",
+"sent": false
 }
 ],
 "last_summary": "2026-12-27"
