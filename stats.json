@@ -1,36 +1,6 @@
 {
 "posts": [
 {
-"at": "2026-12-18T12:11:40+00:00",
-"rel": 2,
-"topic": "Wahlen / Politik (Repräsentantenhaus)",
-"sent": false
-},
-{
-"at": "2026-12-18T12:11:42+00:00",
-"rel": 1,
-"topic": "Außenpolitik / Kanada / COVID-Protest",
-"sent": false
-},
-{
-"at": "2026-12-18T12:11:45+00:00",
-"rel": 1,
-"topic": "Einwanderung / Innenpolitik",
-"sent": false
-},
-{
-"at": "2026-12-18T12:11:47+00:00",
-"rel": 2,
-"topic": "Epstein-Akten / Justiz (kein Marktbezug)",
-"sent": false
-},
-{
-"at": "2026-12-18T12:11:50+00:00",
-"rel": 2,
-"topic": "Kuba-Politik / Begnadigungen",
-"sent": false
-},
-{
 "at": "2026-12-18T16:19:48+00:00",
 "rel": 1,
 "topic": "Kein erkennbares Thema (nur Bildhinweis)",
@@ -946,6 +916,12 @@
 "at": "2027-01-01T02:42:09+00:00",
 "rel": 1,
 "topic": "Kein Inhalt (nur Video-Hinweis)",
+"sent": false
+},
+{
+"at": "2027-01-01T15:55:15+00:00",
+"rel": 2,
+"topic": "Allgemein / Neujahrsgruß",
 "sent": false
 }
 ],
