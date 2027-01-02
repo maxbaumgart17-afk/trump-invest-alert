@@ -911,6 +911,12 @@
 "rel": 9,
 "topic": "Militär/Geopolitik, Iran, Energie (Hormus)",
 "sent": true
+},
+{
+"at": "2027-01-02T01:40:00+00:00",
+"rel": 7,
+"topic": "Geopolitik/Militär, Iran, Öl/Energie",
+"sent": false
 }
 ],
 "last_summary": "2026-12-27"
